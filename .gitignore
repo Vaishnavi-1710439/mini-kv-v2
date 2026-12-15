@@ -3,5 +3,4 @@ hello
 main
 *.o
 *.log
-*.aof
 .DS_Store
